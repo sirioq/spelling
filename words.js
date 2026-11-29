@@ -5,21 +5,21 @@
 // ─────────────────────────────────────────────────────────────
 
 const SPELLING_WORDS = [
-  { word: "gently ",   hint: "softly",   emoji: "🪶" },
-  { word: "simply ",  hint: "not complicated",  emoji: "🍚" },
-  { word: "humbly ",    hint: "modest",    emoji: "😌" },
-  { word: "nobly ",   hint: "grandly",       emoji: "🤴🏻" },
-  { word: "probably ",     hint: "most likely",       emoji: "👍🏽" },
-  { word: "horribly ",     hint: "very bad",       emoji: "🧟‍♂️" },
-  { word: "illegibly ",   hint: "impossible to read",    emoji: "📝" },
-  { word: "impossibly ",    hint: "can't be done",           emoji: "❌" },
-  { word: "incredibly ",   hint: "amazing",    emoji: "🧗🏻‍♂️" },
-  { word: "possibly ",   hint: "maybe",    emoji: "⚖️" },
+  { word: "basically ",   hint: "simply",   emoji: "🍞" },
+  { word: "frantically ",  hint: "manic",  emoji: "🐝" },
+  { word: "dramatically ",    hint: "over the top",    emoji: "🎭" },
+  { word: "comically ",   hint: "funny",       emoji: "🤡" },
+  { word: "critically ",     hint: "finding fault",       emoji: "👎🏼" },
+  { word: "cryptically ",     hint: "like a riddle",       emoji: "🤔" },
+  { word: "heroically ",   hint: "magnificent",    emoji: "🦸🏻‍♀️" },
+  { word: "romantically ",    hint: "in love",           emoji: "🥰" },
+  { word: "numerically ",   hint: "by number",    emoji: "🧮" },
+  { word: "energetically ",   hint: "not lazy",    emoji: "⚡️" },
 ];
 
 // The date of this week's test — shown on the start screen.
 // Update this each week alongside the words.
-const TEST_DATE = "Friday 27th November 2026";
+const TEST_DATE = "Friday 4th December 2026";
 
 // Optional: set the season theme for this week.
 // Choices: "spring" | "summer" | "autumn" | "winter"
